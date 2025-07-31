@@ -1,4 +1,4 @@
-# 🧰 Getting Started
+# Getting Started
 
 This guide will walk you through the basic setup to start crafting your own trims using the Create mod.
 
