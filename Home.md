@@ -13,8 +13,8 @@ Welcome to the official wiki for the **Create: Templates & Gears** !
 
 ## Index
 
-- [Getting Started](Getting-Started.md)
-- [Recipes](Recipes.md)
-- [Machines Used](Machines.md)
-- [Armor Trims](Armor-Trims.md)
-- [FAQ](FAQ.md)
+- [Getting Started](Getting-Started)
+- [Recipes](Recipes)
+- [Machines Used](Machines)
+- [Armor Trims](Armor-Trims)
+- [FAQ](FAQ)
