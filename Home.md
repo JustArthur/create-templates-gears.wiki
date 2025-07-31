@@ -1,4 +1,4 @@
-# 🔧 Create: Templates & Gears
+# Create: Templates & Gears
 
 Welcome to the official wiki for the **Create: Templates & Gears** !
 
@@ -11,7 +11,7 @@ Welcome to the official wiki for the **Create: Templates & Gears** !
 
 ---
 
-## 📚 Index
+## Index
 
 - [Getting Started](Getting-Started.md)
 - [Recipes](Recipes.md)
